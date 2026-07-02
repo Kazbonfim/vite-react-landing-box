@@ -1,0 +1,70 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid var(--borderColor-default);
+  background: var(--bgColor-default);
+  padding: 0.75rem 1.5rem;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: var(--fgColor-default);
+  font-weight: 600;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.brand:hover {
+  color: var(--fgColor-default);
+}
+
+.navLinks {
+  display: none;
+  align-items: center;
+  gap: 1.25rem;
+  margin: 0 auto;
+}
+
+.navLink {
+  font-size: 0.875rem;
+  color: var(--fgColor-muted);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.navLink:hover {
+  color: var(--fgColor-default);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .navLinks {
+    display: flex;
+  }
+}
+
+@media (max-width: 480px) {
+  .loginLabel {
+    display: none;
+  }
+}
